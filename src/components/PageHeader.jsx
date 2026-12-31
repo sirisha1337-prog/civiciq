@@ -1,0 +1,10 @@
+export default function PageHeader({ title, children }) {
+  return (
+    <div className="page-header">
+      <div className="container">
+        <h1>{title}</h1>
+        <p>{children}</p>
+      </div>
+    </div>
+  )
+}
